@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Crimson Castle</title>
+    <title>Fortress Works</title>
     <link rel="icon" href="CrimsonCastle.ico">
     <meta name="theme-color" content="#101827">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Crimson Castle">
+    <meta name="apple-mobile-web-app-title" content="Fortress Works">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="styles.css">
@@ -18,7 +18,7 @@
     <div id="hud">
         <div class="hud-topline">
             <div class="game-brand">
-                <div class="game-title">CRIMSON CASTLE</div>
+                <div class="game-title">FORTRESS WORKS</div>
                 <div class="cc-battle-version cc-version-label">Loading version...</div>
             </div>
 
@@ -188,7 +188,7 @@
         if ("serviceWorker" in navigator) {
             window.addEventListener("load", () => {
                 navigator.serviceWorker.register("./service-worker.js").catch(error => {
-                    console.warn("Crimson Castle offline support could not start:", error);
+                    console.warn("Fortress Works offline support could not start:", error);
                 });
             });
         }
