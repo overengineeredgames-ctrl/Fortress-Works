@@ -2,6 +2,8 @@
 
 Fortress Works is an in-development fortress-building and artillery game.
 
+**Play on the web:** [Fortress Works on GitHub Pages](https://overengineeredgames-ctrl.github.io/Fortress-Works/)
+
 ## Download
 
 Open the [GitHub Releases](https://github.com/overengineeredgames-ctrl/Fortress-Works/releases) page for available builds.
