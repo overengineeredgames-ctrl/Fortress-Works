@@ -10,7 +10,7 @@
     "Rebranded the game from Crimson Castle to Fortress Works across Android, Windows, and the website.",
     "Fixed Smelter production so processed Metal is converted into stored Titanium.",
     "Added Titanium as a selectable construction material, costing 1 Titanium per beam.",
-    "Updated Android and Windows release version metadata to 1.1.1."
+    "Updated Android and Windows release version metadata to 1.1.2."
   ],
   "required": false,
   "minimumVersion": "1.0.0"
