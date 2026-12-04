@@ -44,7 +44,7 @@ window.CCUpdater = (() => {
 
         const title = document.createElement("h2");
         title.className = "cc-update-title";
-        title.textContent = "New update for CC is available!";
+        title.textContent = "New update for Fortress Works is available!";
 
         const description = document.createElement("p");
         description.className = "cc-update-copy";
@@ -152,7 +152,7 @@ window.CCUpdater = (() => {
         if (!checkPromise) {
             checkPromise = window.ccUpdater.checkForUpdates()
                 .catch(error => {
-                    console.warn("CC update check failed:", error.message);
+                    console.warn("Fortress Works update check failed:", error.message);
                     return null;
                 });
         }
@@ -174,7 +174,7 @@ window.CCUpdater = (() => {
             if (info && info.updateAvailable) showPopup(info);
             return info;
         } catch (error) {
-            console.warn("CC update check failed:", error.message);
+            console.warn("Fortress Works update check failed:", error.message);
             return null;
         }
     }
