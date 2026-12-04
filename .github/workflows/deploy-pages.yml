@@ -1,4 +1,4 @@
-name: Deploy Crimson Castle Web App
+name: Deploy Fortress Works Web App
 
 on:
   push:
