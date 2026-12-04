@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build-android:
-    name: Build Crimson Castle for Android
+    name: Build Fortress Works for Android
     runs-on: ubuntu-latest
     steps:
       - name: Check out source
@@ -69,7 +69,7 @@ jobs:
           grep -q "mobile-camera-pad" www/styles.css
           grep -q "syncMobilePad" www/js/drill-bot.js
           VERSION=$(node -p "require('./package.json').version")
-          echo "Verified Crimson Castle v${VERSION}: sniper fire control, Android group selection, deselect control, physics engine, manifest and assets; no APK debug panel."
+          echo "Verified Fortress Works v${VERSION}: sniper fire control, Android group selection, deselect control, physics engine, manifest and assets; no APK debug panel."
 
       - name: Generate Android project
         run: |
@@ -146,7 +146,7 @@ jobs:
           tree.write(manifest, encoding="utf-8", xml_declaration=True)
 
           # Keep Android's clock, battery, signal and navigation bars hidden
-          # while Crimson Castle is running (immersive sticky fullscreen).
+          # while Fortress Works is running (immersive sticky fullscreen).
           java_dir = Path("android/app/src/main/java/com/overengineeredgames/crimsoncastle")
           java_dir.mkdir(parents=True, exist_ok=True)
           main_activity = java_dir / "MainActivity.java"
@@ -193,7 +193,7 @@ jobs:
         shell: bash
         run: |
           VERSION=$(node -p "require('./package.json').version")
-          APK="Crimson-Castle-MOBILE-v${VERSION}.apk"
+          APK="Fortress-Works-MOBILE-v${VERSION}.apk"
           cp android/app/build/outputs/apk/debug/app-debug.apk "$APK"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "apk=$APK" >> "$GITHUB_OUTPUT"
@@ -201,7 +201,7 @@ jobs:
       - name: Upload APK to workflow artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: Crimson-Castle-MOBILE
+          name: Fortress-Works-MOBILE
           path: ${{ steps.apk.outputs.apk }}
           if-no-files-found: error
 
@@ -212,7 +212,7 @@ jobs:
           VERSION="${{ steps.apk.outputs.version }}"
           TAG="v${VERSION}"
           if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" --title "Crimson Castle v${VERSION}" --notes "Crimson Castle Android and desktop release."
+            gh release create "$TAG" --title "Fortress Works v${VERSION}" --notes "Fortress Works Android and desktop release."
           fi
           APK_NAME="${{ steps.apk.outputs.apk }}"
           # Remove a previous asset with the same versioned filename before uploading.
