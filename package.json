@@ -1,7 +1,7 @@
 {
-  "name": "crimson-castle",
-  "version": "1.1.1",
-  "description": "Crimson Castle - a fortress warfare game",
+  "name": "fortress-works",
+  "version": "1.1.2",
+  "description": "Fortress Works - a fortress-building and artillery game",
   "main": "electron-main.js",
   "scripts": {
     "start": "electron .",
@@ -18,7 +18,7 @@
   },
   "build": {
     "appId": "com.overengineeredgames.crimsoncastle",
-    "productName": "Crimson Castle",
+    "productName": "Fortress Works",
     "asar": true,
     "directories": {
       "output": "dist"
@@ -30,12 +30,12 @@
       "styles.css",
       "js/**/*"
     ],
-    "artifactName": "Crimson-Castle-Setup-${version}.${ext}",
+    "artifactName": "Fortress-Works-Setup-${version}.${ext}",
     "publish": [
       {
         "provider": "github",
         "owner": "overengineeredgames-ctrl",
-        "repo": "Crimson-Castle-",
+        "repo": "Fortress-Works",
         "releaseType": "release"
       }
     ],
@@ -55,7 +55,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Crimson Castle",
+      "shortcutName": "Fortress Works",
       "installerIcon": "CrimsonCastle.ico",
       "uninstallerIcon": "CrimsonCastle.ico"
     }

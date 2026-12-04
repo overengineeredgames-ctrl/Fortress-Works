@@ -4,7 +4,7 @@ const path = require("path");
 const { app, BrowserWindow, ipcMain } = require("electron");
 const { autoUpdater } = require("electron-updater");
 
-const MANIFEST_URL = "https://raw.githubusercontent.com/overengineeredgames-ctrl/Crimson-Castle-/main/updater.json";
+const MANIFEST_URL = "https://raw.githubusercontent.com/overengineeredgames-ctrl/Fortress-Works/main/updater.json";
 let mainWindow = null;
 let updateDownloadStarted = false;
 
@@ -58,7 +58,7 @@ ipcMain.handle("cc:check-updates", async () => {
         cache: "no-store",
         signal: AbortSignal.timeout(7000)
     });
-    if (!response.ok) throw new Error("Could not reach the Crimson Castle update server.");
+    if (!response.ok) throw new Error("Could not reach the Fortress Works update server.");
 
     const manifest = await response.json();
     if (!manifest.version || !Array.isArray(manifest.changes)) {
@@ -71,7 +71,7 @@ ipcMain.handle("cc:check-updates", async () => {
         latestVersion: manifest.version,
         updateAvailable: compareVersions(manifest.version, currentVersion) > 0,
         required: Boolean(manifest.required),
-        title: manifest.title || "Crimson Castle update",
+        title: manifest.title || "Fortress Works update",
         description: manifest.description || "",
         changes: manifest.changes,
         releaseDate: manifest.releaseDate || ""

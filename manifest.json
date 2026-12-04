@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Crimson Castle",
-  "short_name": "Crimson Castle",
-  "description": "Build, defend, and battle in Crimson Castle.",
+  "name": "Fortress Works",
+  "short_name": "Fortress Works",
+  "description": "Build, defend, and battle in Fortress Works.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

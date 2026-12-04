@@ -113,7 +113,7 @@
 
         reportText() {
             return JSON.stringify({
-                app: "Crimson Castle debug",
+                app: "Fortress Works debug",
                 generated: new Date().toISOString(),
                 snapshot: this.snapshot(),
                 checks: Object.values(this.checks),
@@ -197,7 +197,7 @@
             panel.innerHTML =
                 '<button id="cc-debug-toggle" type="button">DEBUG</button>' +
                 '<div id="cc-debug-body" hidden>' +
-                '<header><b>CRIMSON CASTLE DEBUG</b>' +
+                '<header><b>FORTRESS WORKS DEBUG</b>' +
                 '<button id="cc-debug-copy" type="button">Copy</button>' +
                 '<button id="cc-debug-clear" type="button">Clear</button>' +
                 '<button id="cc-debug-close" type="button">×</button></header>' +

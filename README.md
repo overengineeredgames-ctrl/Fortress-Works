@@ -1,10 +1,12 @@
-# Crimson Castle
+# Fortress Works
 
-Crimson Castle is an in-development fortress-building and artillery game.
+Fortress Works is an in-development fortress-building and artillery game.
+
+**Play on the web:** [Fortress Works on GitHub Pages](https://overengineeredgames-ctrl.github.io/Fortress-Works/)
 
 ## Download
 
-Open the [GitHub Releases](https://github.com/overengineeredgames-ctrl/Crimson-Castle-/releases) page for available builds.
+Open the [GitHub Releases](https://github.com/overengineeredgames-ctrl/Fortress-Works/releases) page for available builds.
 
 - **WINDOWS:** Download the setup installer or portable ZIP.
 - **MOBILE:** The Android APK is built by the **Build Android APK** workflow. Run it from the GitHub Actions tab; the workflow also attaches the APK to the matching GitHub release. The public website and APK omit the debug panel; the desktop/Electron build retains it.

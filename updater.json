@@ -1,15 +1,16 @@
 {
-  "game": "Crimson Castle",
-  "shortName": "CC",
-  "version": "1.1.1",
-  "releaseDate": "2026-11-26T00:00:00.000Z",
+  "game": "Fortress Works",
+  "shortName": "FW",
+  "version": "1.1.2",
+  "releaseDate": "2026-12-04T00:00:00.000Z",
   "channel": "stable",
-  "title": "Crimson Castle 1.1.1",
-  "description": "Crimson Castle 1.1.1 is available.",
+  "title": "Fortress Works 1.1.2",
+  "description": "Fortress Works 1.1.2 is available.",
   "changes": [
+    "Rebranded the game from Crimson Castle to Fortress Works across Android, Windows, and the website.",
     "Fixed Smelter production so processed Metal is converted into stored Titanium.",
     "Added Titanium as a selectable construction material, costing 1 Titanium per beam.",
-    "Updated Android and Windows release version metadata to 1.1.1."
+    "Updated Android and Windows release version metadata to 1.1.2."
   ],
   "required": false,
   "minimumVersion": "1.0.0"

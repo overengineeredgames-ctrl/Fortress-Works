@@ -13,7 +13,7 @@ permissions:
 jobs:
   publish-windows:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
-    name: Build and publish Crimson Castle
+    name: Build and publish Fortress Works
     runs-on: windows-latest
     steps:
       - name: Check out source
