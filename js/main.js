@@ -604,7 +604,7 @@ var Game = window.Game = {
         this.startScreen = this.createOverlay("forts-start-screen", `
             <div class="forts-menu-card">
                 <div class="forts-pause-label">REAL-TIME FORTRESS WARFARE</div>
-                <h1 class="forts-menu-title">CRIMSON CASTLE</h1>
+                <h1 class="forts-menu-title">FORTRESS WORKS</h1>
                 <p class="forts-menu-subtitle">
                     Build your fortress. Protect your core. Destroy the enemy.
                 </p>
@@ -656,7 +656,7 @@ var Game = window.Game = {
                             <span class="cc-map-preview-label">ORIGINAL BATTLEFIELD</span>
                         </div>
                         <h2>Base Map</h2>
-                        <p>The original Crimson Castle battlefield.</p>
+                        <p>The original Fortress Works battlefield.</p>
                         <button class="forts-menu-button primary" id="cc-select-base-map">
                             SELECT BASE MAP
                         </button>
@@ -822,7 +822,7 @@ var Game = window.Game = {
 
         this.bootScreen = this.createOverlay("cc-boot-screen", `
             <div class="cc-boot-scene cc-boot-game">
-                <h1 class="cc-boot-title">Crimson Castle</h1>
+                <h1 class="cc-boot-title">Fortress Works</h1>
                 <div class="cc-boot-subtitle">A fortress warfare game</div>
                 <div class="cc-version-label" id="cc-boot-version">Loading version...</div>
             </div>
@@ -1238,7 +1238,7 @@ var Game = window.Game = {
             panel.innerHTML = `
                 <div class="research-menu">
                     <header class="research-menu-header">
-                        <div><p class="research-eyebrow">CRIMSON CASTLE</p><h2 id="research-menu-title">Research Station</h2></div>
+                        <div><p class="research-eyebrow">FORTRESS WORKS</p><h2 id="research-menu-title">Research Station</h2></div>
                         <button type="button" class="research-close" aria-label="Close research menu">×</button>
                     </header>
                     <p class="research-intro">Choose a field to explore.</p>
